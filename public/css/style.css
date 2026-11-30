@@ -44,7 +44,7 @@ html, body{
 }
 
 header {
-    background-color: #9057fb;
+    background-color: #5a189a;
     color: white;
     display: flex;
     padding-left: 1.1vw;
@@ -56,19 +56,18 @@ header {
     font-size: 2.6rem;
     padding-right: 8vw;
     margin: 0;
-    color: black;
+    color: #000146;
 }
 
 .sous_titre_header {
     font-family: "Giga gras", serif;
     font-size: 1.4rem;
     margin: 0;
-    color: black;
+    color: #000146;
 }
 
 .case_header .simple {
     margin: 0;
-
 }
 
 .simple p {
@@ -83,14 +82,22 @@ header {
     align-items: center;
 }
 
+.transition_couleur {
+    background-image: linear-gradient(to bottom, #1a0046, #240046);
+}
+
+.transition_couleur2 {
+    background-image: linear-gradient(to top, #1a0046, #240046);
+}
+
 .contenu_presentation {
-    background-color: #000000;
+    background-color: #1a0046;
     display: flex;
     flex-direction: column;
     color: white;
     align-items: center;
     justify-content: center;
-    font-size: 1.15rem;
+    font-size: 1.3rem;
 }
 
 .contenu_presentation h1 {
@@ -104,14 +111,133 @@ header {
     margin: 1.5vh;
 }
 
+.qui_boite_presentation1 {
+    display: flex;
+    flex-direction: column;
+    width: 55%;
+    padding: 3% 1% 2% 4%;
+}
+
+.qui_boite_presentation2 {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    padding: 2%;
+}
+
 .qui_presentation {
-    padding: 4%;
+    background-color: #240046;
+    color: white;
+    padding: 4% 0 6% 0;
+    display: flex;
+    flex-direction: row;
 }
 
 .qui_presentation h1 {
-    font-size: 3rem;
+    font-size: 4rem;
 }
 
 .qui_presentation p {
+    font-size: 1.5rem;
+    line-height: 1.4;
+}
+
+.qui_presentation li {
+    line-height: 50px;
     font-size: 1.3rem;
 }
+
+.histoire_presentation {
+    display: flex;
+    flex-direction: row;
+    background-color: #240046;
+    color: white;
+}
+
+.histoire_presentation h1 {
+    font-size: 4rem;
+}
+
+.histoire_presentation p {
+    font-size: 1.5rem;
+    line-height: 1.4;
+}
+
+.histoire_boite_presentation1 {
+    display: flex;
+    flex-direction: column;
+    width: 55%;
+    padding: 3% 1% 2% 4%;
+}
+
+.histoire_boite_presentation2 {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    padding: 5% 2% 2% 2% ;
+}
+
+.presentation_contact {
+    background-color: #1a0046;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+}
+
+.presentation_contact h1 {
+    padding: 3.2vh;
+    font-size: 4rem;
+}
+
+.presentation_contact img {
+    width: 45%;
+    height: auto;
+    margin: 1.5vh;
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    padding: 1vh ;
+    height: 13vh;
+    background-color: #5a189a;
+    gap: 5%;
+}
+
+.titre_footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-family: "Giga gras", serif;
+}
+
+
+.mentions_legales {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-family: "Base", serif;
+}
+
+.email_footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-family: "Italique", serif;
+}
+
+.logo_footer img {
+    height: auto;
+    width: 13vh;
+}
+
+

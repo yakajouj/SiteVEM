@@ -56,3 +56,42 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+
+# Documentation du site internet de VEM sous Laravel
+
+Ce document fournit les éléments qui ont permis la conception du site internet de VEM, de l'analyse à la programmation.
+
+# Analyse des besoins
+
+## Analyse préliminaire
+
+VEM est une PME se spécialisant dans l'extraction et la recherche autour du Vercorium. Dans ce contexte imaginaire, nous devons réaliser un site internet afin de promouvoir les activités de l'entreprise au plus grand nombre. 
+
+Pour réaliser au mieux le projet, il est essentel de plannifier les tâches à réaliser. Le plan initial était donc :
+
+- Analyse du sujet et des ressources proposées
+- Repérage des besoins utilisateurs et fonctionnels
+- Séquencement et plannification des tâches du projet
+
+## Analyse du sujet
+
+Après lecture des documents, on se rend compte que VEM demande plusieurs fonctionnalités. 
+
+D'abord la PME souhaite une page vitrine, qui présente au plus grand nombre les activités de VEM. On va y présenter :
+
+- L'entreprise
+- Son histoire
+- Ses locaux
+- Les personnes qui y travaillent
+- Ses partenaires
+
+Des pages complémentaires sont aussi demandées, comme un fil d'actualité ou encore un formulaire de contact.
+
+Le site a aussi besoin d'une partie fonctionnelle pour les employés. Après s'être connecté avec ses identifiants, l'utilisateur aura accès à différentes applications selon ses droits. Des besoins sont notamment exprimés en ce qui concerne : 
+- la gestion des stocks
+- la logistique
+- la communication 
+- le cycle de modélisation scientifique
+
+## Analyse fonctionnelle
