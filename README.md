@@ -95,3 +95,8 @@ Le site a aussi besoin d'une partie fonctionnelle pour les employés. Après s'�
 - le cycle de modélisation scientifique
 
 ## Analyse fonctionnelle
+
+Après avoir décortiqué le contexte de base, nous pouvons nous pencher sur les fonctions concrètes à implémenter dans notre application. Cette étape va reprendre les points abordés au-dessus, en spécifiant les solutions techniques et logicielles à apporter. Pour notre programme, il faudra donc :
+- un site internet sous Laravel, avec un front-end en guise de site vitrine.
+- une base de données qui gère les informations concernant les salariés, leurs informations et les droits accordés.
+- un back-end interne à VEM afin de coordonner les différentes activités de l'entreprise

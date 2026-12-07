@@ -48,7 +48,11 @@ header {
     color: white;
     display: flex;
     padding-left: 1.1vw;
-    height: 10vh;
+    text-decoration: none;
+}
+
+a, p {
+    text-decoration: none;
 }
 
 .titre_header {
@@ -72,6 +76,7 @@ header {
 
 .simple p {
     font-size: 1.15rem;
+    color: white;
 }
 
 .logo_header img {
@@ -208,6 +213,7 @@ footer {
     height: 13vh;
     background-color: #5a189a;
     gap: 5%;
+    color: white;
 }
 
 .titre_footer {
@@ -240,4 +246,113 @@ footer {
     width: 13vh;
 }
 
+.presentation_soutien {
+    padding: 6%;
+}
 
+.presentation_soutien h1 {
+    font-size: 4rem;
+    padding-bottom: 6vh;
+}
+
+.liste_soutien {
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    display: flex;
+    flex-direction: row;
+    gap: 5vw;
+}
+
+.soutien img {
+    width: auto;
+    height: 10vh;
+}
+
+.decouverte_equipe {
+    padding: 6%;
+}
+
+.decouverte_equipe h1 {
+    font-size: 4rem;
+    padding-bottom: 6vh;
+}
+
+.liste_equipe {
+    align-content: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: row;
+    gap: 7vw;
+    margin: 0 0 7vh;
+}
+
+.membre_equipe {
+    width: 18vw;
+}
+
+.membre_equipe p {
+    margin: 0;
+    text-align: center;
+}
+
+.membre_equipe img {
+    width: 100%;
+}
+
+.membre_equipe .titre {
+    margin: 0;
+    font-family: "Gras", serif;
+    font-size: 1.2rem;
+}
+
+.decouverte_locaux {
+    background-color: #1a0046;
+    color: white;
+    font-size: 1.3rem;
+    padding: 6%;
+}
+
+.liste_boite {
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 15vh;
+}
+
+.decouverte_locaux_boite1 {
+    display: flex;
+    flex-direction: column;
+    width: 55%;
+    padding: 0 0 0 0;
+}
+
+.decouverte_locaux_boite2 {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    padding: 0 0 0 10vh;
+}
+
+.decouverte_locaux h1 {
+    font-size: 4rem;
+    font-family: "Giga gras", serif;
+    padding-bottom: 6vh;
+}
+
+.decouverte_locaux h2 {
+    font-size: 3rem;
+    font-family: "Italique gras", serif;
+}
+
+.decouverte_locaux_boite2_1 {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+}
+
+.decouverte_locaux_boite2_2 {
+    display: flex;
+    flex-direction: column;
+    width: 55%;
+    padding: 0 0 0 10vh;
+}
